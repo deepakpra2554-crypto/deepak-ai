@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Deepak AI</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23ffb52e' d='M50 5C35 24 38 39 50 47 62 39 65 24 50 5Z'/%3E%3Cpath fill='%23f07818' d='M12 52h76c-4 25-20 38-38 38S16 77 12 52Z'/%3E%3Cpath fill='none' stroke='%23ffe0a0' stroke-width='5' d='M19 61h62'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <header class="side-head">
+        <h1>Chats</h1>
+        <button class="icon-btn" id="newChat" title="New chat" aria-label="New chat">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6z"/></svg>
+        </button>
+      </header>
+      <div class="search"><input id="search" placeholder="Search or start a new chat" aria-label="Search chats"></div>
+      <ul class="chat-list" id="chatList"></ul>
+    </aside>
+
+    <main class="thread" id="thread">
+      <header class="thread-head">
+        <button class="icon-btn back" id="back" aria-label="Back">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z"/></svg>
+        </button>
+        <div class="diya-icon avatar" aria-hidden="true">🪔</div>
+        <div class="who">
+          <strong>Deepak AI</strong>
+          <small id="status">online</small>
+        </div>
+        <button class="icon-btn" id="clear" title="Clear chat" aria-label="Clear chat">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M6 19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7H6zM19 4h-3.5l-1-1h-5l-1 1H5v2h14z"/></svg>
+        </button>
+      </header>
+
+      <section class="messages" id="messages" aria-live="polite"></section>
+
+      <div class="suggestions" id="suggestions"></div>
+
+      <form class="composer" id="composer">
+        <textarea id="input" rows="1" placeholder="Message Deepak AI…" aria-label="Message"></textarea>
+        <button class="send" id="send" type="submit" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
+        </button>
+      </form>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
